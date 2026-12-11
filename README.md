@@ -1,7 +1,13 @@
 # 自宅撮影プランナー（Home Sky Planner）
 
+A home-sky astrophotography planner: find which targets you can shoot, and when, from a 360° obstruction mask. Single HTML file, no installation.
+
 建物や木に囲まれた自宅の庭やベランダから、**何を・何時から何時まで撮れるか**を判断するための天体撮影計画ツールです。
 HTMLファイル1つで動き、インストールもアカウントも不要です。
+
+**[ブラウザで開く（GitHub Pages）](https://alatafelis.github.io/HomeSkyPlanner/)** ・ **[index.html をダウンロード](https://github.com/alatafelis/HomeSkyPlanner/raw/main/index.html)**
+
+![画面例](screenshot.jpg)
 
 制作：asuka@alatafelis（Claudeで作成）
 
@@ -21,7 +27,8 @@ HTMLファイル1つで動き、インストールもアカウントも不要で
 
 ## 使い方
 
-1. `index.html` をダウンロードして、Edge または Chrome で開きます。
+1. 上の「ブラウザで開く」から使うか、`index.html` をダウンロードして Edge または Chrome で開きます。
+   - 保存されるデータは、開いた場所（WebのURL／ダウンロードしたファイル）ごとに別々です。移すときはバックアップを使います。
 2. 「撮影地の設定」タブで、緯度・経度と360°画像を登録します。方位を合わせたら「この撮影地を保存」を押します。
 3. 「今夜の計画」タブで、撮影候補と撮影できる時間を確認します。
 
