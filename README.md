@@ -7,6 +7,8 @@ HTMLファイル1つで動き、インストールもアカウントも不要で
 
 **[ブラウザで開く（GitHub Pages）](https://alatafelis.github.io/HomeSkyPlanner/)** ・ **[index.html をダウンロード](https://github.com/alatafelis/HomeSkyPlanner/raw/main/index.html)**
 
+**English: [Open in browser](https://alatafelis.github.io/HomeSkyPlanner/index_en.html)** ・ **[Download index_en.html](https://github.com/alatafelis/HomeSkyPlanner/raw/main/index_en.html)** ・ [About (English)](#english)
+
 ![画面例](screenshot.jpg)
 
 制作：asuka@alatafelis（Claudeで作成）
@@ -63,3 +65,21 @@ HTMLファイル1つで動き、インストールもアカウントも不要で
 - 太陽・月の位置計算：Paul Schlyter の簡易式
 - 天気予報データ：[Open-Meteo.com](https://open-meteo.com/)（CC BY 4.0）経由の気象庁MSM・ECMWF
 - フォント：Zen Kaku Gothic New、JetBrains Mono（SIL Open Font License 1.1。Google Fonts から読み込み）
+
+---
+
+## English
+
+Home Sky Planner helps you decide **what you can shoot, and from when to when**, from a backyard or balcony surrounded by buildings and trees. It runs as a single HTML file — no installation, no account.
+
+- **Your visible sky**: detect the obstruction line from a 360° camera image (equirectangular, 2:1), then fix it with brush, rectangle and line tools. Windows of sky under eaves are supported.
+- **Candidates**: targets that fit your field of view, with the hours each can be shot. The whole frame must be clear of obstruction (alt-az or equatorial).
+- **Moonlight**, **night plans** (auto-arranged, drag to adjust, export as HTML), **season outlook**, **comets** from MPC orbital elements.
+- **Catalogs**: Messier, NGC/IC (OpenNGC), Caldwell, Sharpless (Sh2).
+- **Weather (optional)**: JMA MSM cloud/rain/humidity/wind for Japan, with an optional ECMWF comparison. When enabled, only the site's approximate position (rounded to 2 decimals) is sent to Open-Meteo. Note that MSM covers Japan only.
+- **Image library (Edge/Chrome)**: copies your images into per-target folders and shows thumbnails and a gallery.
+- Equipment presets: Seestar S30 Pro / S50 / S50 Pro, DWARFLAB DRACO, DWARF 3, DWARF mini (custom also available).
+
+Data is stored in your browser only. Export a backup regularly (bottom of “Site setup”). The Japanese and English pages on GitHub Pages share the same data.
+
+License: GPLv3. Catalog data from OpenNGC is CC BY-SA 4.0. See the credits above.
